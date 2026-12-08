@@ -1,0 +1,10 @@
+# Model weights (downloaded on first run; Indic-Transcribe is licence-gated)
+indic_transcribe_flex/
+shruti_model/
+
+# Local recordings
+samples/
+
+.venv/
+__pycache__/
+.DS_Store

@@ -1,0 +1,7 @@
+cactus-compute
+huggingface_hub
+gradio
+soundfile
+scipy
+numpy
+
