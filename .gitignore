@@ -1,5 +1,5 @@
-# Model weights (downloaded on first run; Indic-Transcribe is licence-gated)
-indic_transcribe_flex/
+# Model weights are never committed. Indic-Transcribe lives in ~/.cache/hinglish-stt;
+# the Shruti example downloads into its own folder.
 shruti_model/
 
 # Local recordings
@@ -7,4 +7,6 @@ samples/
 
 .venv/
 __pycache__/
+*.egg-info/
+.pytest_cache/
 .DS_Store

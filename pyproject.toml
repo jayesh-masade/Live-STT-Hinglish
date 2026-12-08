@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hinglish-stt"
+version = "0.1.0"
+description = "Local Hinglish speech-to-text (live microphone and files) built on Bodhan AI's Indic-Transcribe Flex"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"  # bodhan-genai supports 3.12 only
+dependencies = [
+  # Pinned to the commit this project was tested against.
+  "bodhan-genai[asr-infer] @ git+https://github.com/Bodhan-AI/bodhan_genai@62090c5e8f77588f1adb1dd745af1b9b8530dfb7",
+  "gradio>=6.32",
+  "huggingface_hub>=1.27",
+  "safetensors",
+  "soundfile",
+  "torch",
+]
+
+[project.scripts]
+hinglish-stt = "hinglish_stt.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
